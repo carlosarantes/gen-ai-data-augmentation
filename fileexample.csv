@@ -1,0 +1,16 @@
+ProductID,ProductName,Category,Price,StockQuantity,Supplier,Description
+101,Dog Food,Food,25.99,100,PetSuppliesCo,Premium dry dog food with essential nutrients.
+102,Cat Litter,Litter,15.5,200,FelineProducts,Clumping cat litter with odor control.
+103,Bird Cage,Housing,45.0,50,AviaryHomes,Spacious bird cage suitable for small to medium birds.
+104,Fish Tank,Housing,60.75,20,AquaWorld,Glass fish tank with filtration system.
+105,Rabbit Hutch,Housing,75.0,10,BunnyHavens,Wooden rabbit hutch with waterproof roof.
+106,Hamster Food,Food,12.99,150,RodentiaSupplies,Nutritious food mix for hamsters and other small rodents.
+107,Reptile Terrarium,Housing,95.0,30,HerpHabitat,"Large terrarium with heat lamp and substrate, ideal for reptiles."
+108,Dog Leash,Accessories,19.99,80,PawGear,Durable and comfortable dog leash with a padded handle.
+109,Cat Scratching Post,Furniture,35.0,60,FelineFurniture,Sturdy scratching post to help keep your cat's claws healthy.
+110,Parrot Food,Food,28.5,100,AvianNutrition,High-quality mixed seeds and pellets for parrots.
+111,Aquarium Filter,Equipment,29.99,40,AquaClear,Efficient filter for tanks up to 50 gallons.
+112,Ferret Cage,Housing,110.0,25,FerretFun,Multi-level cage designed for ferrets with plenty of space to play.
+113,Dog Bed,Bedding,40.0,70,PawComfort,Soft and cozy dog bed for small and medium breeds.
+114,Aquatic Plants,Decoration,15.0,150,GreenOcean,Live aquatic plants to enhance your aquarium's beauty.
+115,Small Animal Playpen,Accessories,48.0,50,PetPlayWorld,Expandable playpen for small animals providing a safe space.
